@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Absensi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Bintang -->
+    <div class="stars">
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+    </div>
+
+    <!-- Awan -->
+    <div class="clouds">
+        <div class="cloud cloud1"></div>
+        <div class="cloud cloud2"></div>
+        <div class="cloud cloud3"></div>
+    </div>
+
+    <!-- Konten Utama -->
+    <div class="container">
+        <header>
+            <div class="logo">SA</div>
+            <h1>Sistem Absensi Rangkang</h1>
+        </header>
+
+        <div class="card">
+            <form id="absensiForm">
+                <div class="form-group">
+                    <label for="nama">Nama Lengkap</label>
+                    <input type="text" id="nama" placeholder="Masukkan nama lengkap" required>
+                </div>
+                <div class="form-group">
+                    <label for="nip">NIM</label>
+                    <input type="text" id="nip" placeholder="Masukkan NIM" required>
+                </div>
+                <div class="button-group">
+                    <button type="button" class="btn-checkin" onclick="handleAbsensi('Check In')">
+                        Check In
+                    </button>
+                    <button type="button" class="btn-checkout" onclick="handleAbsensi('Check Out')">
+                        Check Out
+                    </button>
+                </div>
+            </form>
+        </div>
+
+        <div class="card">
+            <h2>Riwayat Absensi</h2>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Nama</th>
+                            <th>NIM</th>
+                            <th>Status</th>
+                            <th>Tanggal</th>
+                            <th>Waktu</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tableBody">
+                        <tr>
+                            <td colspan="5" class="empty-state">
+                                Belum ada data absensi
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- Ilustrasi Warung -->
+    <div class="warung-illustration">
+        <div class="ground"></div>
+        <div class="warung">
+            <div class="warung-roof"></div>
+            <div class="warung-body">
+                <div class="warung-window left"></div>
+                <div class="warung-window right"></div>
+                <div class="warung-door"></div>
+                <div class="warung-sign">RANGKANG</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <div class="toast-icon">✓</div>
+        <div class="toast-message" id="toastMessage"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
